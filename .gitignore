@@ -30,6 +30,7 @@ weights/
 
 # Legacy scratch notebooks & local PDFs (optional: remove if you want to track them)
 Notebooks/
+*.pdf
 
 # OS / IDE files
 .DS_Store
