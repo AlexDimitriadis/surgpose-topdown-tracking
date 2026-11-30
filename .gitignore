@@ -20,6 +20,8 @@ datasets/
 # Training outputs & model checkpoints
 runs/
 work_dirs/
+eval_dirs/
+outputs/
 checkpoints/
 weights/
 *.pt
