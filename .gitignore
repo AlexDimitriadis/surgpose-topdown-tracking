@@ -1,0 +1,36 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Datasets, extracted frames, and serialized outputs
+Data/
+Processed/
+data/
+datasets/
+*.pkl
+*.zip
+*.mp4
+
+# Training outputs & model checkpoints
+runs/
+work_dirs/
+checkpoints/
+weights/
+*.pt
+*.pth
+*.onnx
+
+# Legacy scratch notebooks & local PDFs (optional: remove if you want to track them)
+Notebooks/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
