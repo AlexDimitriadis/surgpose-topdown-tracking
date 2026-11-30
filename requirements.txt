@@ -19,14 +19,14 @@ torchvision>=0.16.0
 ultralytics>=8.1.0
 
 # =============================================================================
-# Stage 2: 2D Pose Estimation (to be populated with pose_estimation/)
+# Stage 2: 2D Pose Estimation (pose_estimation/)
+# Note: Install mmcv from OpenMMLab's pre-built wheel index matching your
+# PyTorch + CUDA version (see README.md) to avoid compiling from source.
 # =============================================================================
-# torch>=2.0.0
-# torchvision>=0.15.0
-# mmengine
-# mmcv>=2.0.0
-# mmdet>=3.0.0
-# mmpose>=1.0.0
+mmengine>=0.8.0
+mmcv>=2.1.0,<2.2.0
+mmdet>=3.1.0
+mmpose>=1.1.0
 
 # =============================================================================
 # Stage 3 & Evaluation (to be populated with filtering/ & evaluation/)
